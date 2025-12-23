@@ -37,7 +37,7 @@ function Navigation() {
   }, []);
 
   const navLinks = [
-    { href: "#about", label: "About Megan" },
+    { href: "#about", label: "About Me" },
     { href: "#services", label: "Services" },
     { href: "#testimonials", label: "Testimonials" },
     { href: "#contact", label: "Contact" }
@@ -182,10 +182,10 @@ function Hero() {
           
           <motion.h1
             variants={fadeInUp}
-            className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-light text-white leading-tight"
+            className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold text-white leading-tight"
             data-testid="text-hero-headline"
           >
-            Feeling stuck in patterns that no longer serve you?
+            A space to feel safe, supported, and seen.
           </motion.h1>
           
           <motion.p
@@ -193,7 +193,7 @@ function Hero() {
             className="text-lg sm:text-xl lg:text-2xl text-white/90 font-light max-w-2xl mx-auto leading-relaxed"
             data-testid="text-hero-subheadline"
           >
-            You deserve relationships that feel authentic and fulfilling. Let's discover the better version of you—together.
+            Confidential counselling to help you move forward with clarity.
           </motion.p>
           
           <motion.div
@@ -264,13 +264,13 @@ function AboutSection() {
             </h2>
             <div className="space-y-5 text-muted-foreground leading-relaxed">
               <p data-testid="text-about-p1">
-                I understand the frustration and loneliness that can come with relationship struggles. You're a busy professional juggling life admin, work, and relationships—and sometimes it feels like no one ever taught you how to navigate it all.
+                I understand the frustration and loneliness that can come with relationship struggles. You're a busy professional juggling life admin, work, and relationships,and sometimes it feels like no one ever taught you how to navigate it all.
               </p>
               <p data-testid="text-about-p2">
                 As an accredited member of the Australian Counselling Association, I provide a safe and supportive space to help you navigate life's challenges. Whether you're facing personal struggles or difficulties in your relationships, I'm here to help you find clarity.
               </p>
               <p data-testid="text-about-p3">
-                My approach is hands-on and practical—I use whiteboards, worksheets, and actionable strategies you can apply immediately. Because I believe there's a better, more authentic version of you waiting to emerge.
+                My approach is hands-on and practical; I use whiteboards, worksheets, and actionable strategies you can apply immediately. Because I believe there's a better, more authentic version of you waiting to emerge.
               </p>
             </div>
             
